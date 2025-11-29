@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Torneo Day of Defeat - Tu Clan</title>
+<style>
+    /* VARIABLES DE COLOR */
+    :root {
+        --color-bg-body: #1c1c1c; /* Negro semioscuro */
+        --color-bg-section: #333333; /* Gris oscuro para las cajas de contenido */
+        --color-header: #4a5342; /* Verde militar oscuro */
+        --color-nav: #2c3328; /* Verde aún más oscuro */
+        --color-accent: #991f24; /* Rojo fuerte para botones/links */
+        --color-text: white; /* Texto principal */
+    }
+
+    body {
+        font-family: 'Arial Black', Gadget, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: var(--color-bg-body);
+        color: var(--color-text);
+    }
+    
+    /* ESTILO DEL ENCABEZADO */
+    header {
+        background-image: url('imagen/cabecera.png');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        /* Color de respaldo si la imagen falla */
+        background-color: var(--color-header); 
+        min-height: 250px;
+        padding: 22px 0;
+        color: var(--color-text);
+        /* Hacemos el texto más legible sobre fondos complejos */
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9); 
+        text-align: center;
+    }
+    header h1 {
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    /* ESTILO DE LA NAVEGACIÓN */
+    nav {
+        background-color: var(--color-nav);
+        padding: 10px 0;
+        text-align: center;
+        border-bottom: 2px solid var(--color-accent); /* Línea de acento roja */
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        padding: 10px 20px;
+        margin: 0 5px;
+        border-radius: 3px;
+        transition: background-color 0.3s;
+    }
+    nav a:hover {
+        background-color: var(--color-accent); /* Rojo al pasar el ratón */
+    }
+    
+    .container {
+        width: 80%;
+        margin: auto;
+        overflow: hidden;
+        padding: 40px 0; /* Más espacio */
+    }
+    
+    /* ESTILO DE LAS SECCIONES DE CONTENIDO */
+    section {
+        background: var(--color-bg-section);
+        padding: 30px;
+        margin-bottom: 30px;
+        border-radius: 5px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    }
+    
+    section h2 {
+        color: #cd0f17; /* Títulos en rojo para contraste */
+        border-bottom: 2px solid var(--color-nav);
+        padding-bottom: 10px;
+        margin-top: 0;
+    }
+
+    /* ESTILOS DE TABLAS */
+    table {
+        background-color: #444;
+    }
+    table th {
+        background-color: #5a5a5a;
+        color: var(--color-text);
+    }
+    table tr:nth-child(even) {
+        background-color: #3d3d3d; /* Rayas alternas para mejor legibilidad */
+    }
+    
+    /* ESTILO DEL BOTÓN DE INSCRIPCIÓN (lo que estaba inline) */
+    .button-link {
+        background-color: var(--color-accent) !important; 
+        color: white; 
+        padding: 15px 30px; 
+        text-decoration: none; 
+        border-radius: 5px; 
+        font-size: 1.2em; 
+        font-weight: bold; 
+        display: inline-block;
+        transition: background-color 0.3s;
+    }
+    .button-link:hover {
+        background-color: #b8252a !important; /* Rojo más claro al pasar el ratón */
+    }
+    
+    /* ESTILO DEL FOOTER */
+    footer {
+        background-color: var(--color-nav);
+        color: #aaa;
+        padding: 15px;
+        text-align: center;
+        border-top: 2px solid var(--color-accent);
+    }
+</style>
+</head>
+<body>
+
+    <header>
+        <h1>🏆 Torneo Day of Defeat: Premier League 🏆</h1>
+        <p>¡La batalla por la gloria del clan ha comenzado!</p>
+    </header>
+
+    <nav>
+        <a href="#noticias">Noticias</a>
+        <a href="#inscripcion">Inscripción</a>
+        <a href="#fechas">Calendario</a>
+        <a href="#posiciones">Tabla de Posiciones</a>
+    </nav>
+
+    <div class="container">
+
+        <section id="noticias">
+            <h2>📰 Últimas Noticias</h2>
+            
+            <article>
+                <h3>¡Abiertas las inscripciones!</h3>
+                <p><strong>[28 de Noviembre de 2025]</strong> - ¡Es hora de que los clanes se registren para la gran competencia! Revisa la sección de Inscripción para más detalles.</p>
+            </article>
+
+            <article>
+                <h3>Reglas Oficiales Publicadas</h3>
+                <p>Las reglas detalladas del torneo y los formatos de mapa están disponibles en nuestro foro o Discord oficial.</p>
+            </article>
+        </section>
+
+        <section id="inscripcion">
+            <h2>📝 Inscripción de Clanes</h2>
+            <p>Haz clic en el botón de abajo para acceder al formulario de registro. ¡No olvides revisar las reglas antes de inscribirte!</p>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScatBjXl55W6UdHgGBUGGX15MHu63Qnv26kFf7EsBG8bkzneA/viewform?usp=header" 
+                   target="_blank" 
+                   class="button-link">
+                    👉 Ir al Formulario de Inscripción
+                </a>
+            </div>
+        </section>
+
+        <section id="fechas">
+            <h2>📅 Calendario y Fechas de Enfrentamientos</h2>
+            <p>Los enfrentamientos de la primera ronda son los siguientes:</p>
+            
+            <table border="1" width="100%" style="border-collapse: collapse;">
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Hora (GMT-3)</th>
+                        <th>Encuentro</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Sábado 07/Dic</td>
+                        <td>19:00</td>
+                        <td>**[Clan A]** vs **[Clan B]**</td>
+                    </tr>
+                    <tr>
+                        <td>Sábado 07/Dic</td>
+                        <td>21:00</td>
+                        <td>**[Clan C]** vs **[Clan D]**</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="posiciones">
+            <h2>📊 Tabla de Posiciones</h2>
+            <p>Esta tabla se actualizará al finalizar cada ronda. (Aquí puedes incrustar una hoja de Google Sheets si lo prefieres).</p>
+            
+            <table border="1" width="100%" style="border-collapse: collapse;">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Clan</th>
+                        <th>Jugados</th>
+                        <th>Ganados</th>
+                        <th>Puntos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>**[Clan Alpha]**</td>
+                        <td>2</td>
+                        <td>2</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>[Clan Beta]</td>
+                        <td>2</td>
+                        <td>1</td>
+                        <td>3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <footer>
+        <p style="text-align: center; padding: 10px; background-color: #333; color: white;">&copy; 2025 Torneo Day of Defeat.</p>
+    </footer>
+
+</body>
+</html>
